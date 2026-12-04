@@ -47,4 +47,3 @@ curl -fL 'https://archive.ics.uci.edu/static/public/275/bike%2Bsharing%2Bdataset
 
 The scripts write new results under `results/`. Use `--out` with a fresh
 directory for reruns of the final synthetic or Bike Sharing experiments.
-
